@@ -48,7 +48,7 @@ plt.rcParams.update({
     "figure.dpi": 100,
 })
 
-SOURCE = "Fuente: Banco Central de Bolivia. Consultado el 1 de diciembre de 2026."
+SOURCE = "Source: Banco Central de Bolivia. Retrieved December 1, 2026."
 
 
 def style(ax, title, subtitle=None):
@@ -70,7 +70,7 @@ def save(fig, name, source_y=-0.14):
 
 
 def millions(x, _):
-    return f"{x/1_000_000:,.0f}".replace(",", " ")
+    return f"{x/1_000_000:,.0f}"
 
 
 # --- Data --------------------------------------------------------------------
@@ -91,38 +91,38 @@ fig, ax = plt.subplots(figsize=(7.2, 4.2))
 bars = ax.bar([str(y) for y in years], wallet_value, color=ACCENT, width=0.58)
 bars[-1].set_color(ACCENT)
 for b, v in zip(bars, wallet_value):
-    ax.annotate(f"{v:,.0f}".replace(",", " "), (b.get_x() + b.get_width() / 2, v),
+    ax.annotate(f"{v:,.0f}", (b.get_x() + b.get_width() / 2, v),
                 ha="center", va="bottom", fontsize=9.5, fontweight="bold", xytext=(0, 3),
                 textcoords="offset points")
-style(ax, "La billetera móvil se multiplicó por 16 en tres años",
-      "Valor de las operaciones con billetera móvil, en millones de bolivianos")
+style(ax, "Mobile wallet value grew 16x in three years",
+      "Value of mobile wallet transactions, BOB millions")
 ax.set_ylim(0, max(wallet_value) * 1.16)
 ax.set_yticks([])
 ax.grid(False)
 ax.spines["left"].set_visible(False)
-save(fig, "01-valor-billetera-movil.svg", source_y=-0.11)
+save(fig, "01-wallet-value.svg", source_y=-0.11)
 
 
 # --- 2. Operations by instrument, 2022-2025 ----------------------------------
 
 fig, ax = plt.subplots(figsize=(7.2, 4.4))
 series = [
-    ("Transferencias electrónicas (OETF)", oetf_ops, NEUTRAL),
-    ("Billetera móvil", wallet_ops, ACCENT),
-    ("Tarjetas electrónicas", card_ops, FADE),
+    ("Electronic fund transfers (OETF)", oetf_ops, NEUTRAL),
+    ("Mobile wallet", wallet_ops, ACCENT),
+    ("Electronic cards", card_ops, FADE),
 ]
 for label, vals, color in series:
     ax.plot(years, vals, color=color, linewidth=2.2, marker="o", markersize=4.5,
             markerfacecolor="white", markeredgewidth=1.8, label=label, zorder=3)
     ax.annotate(label, (years[-1], vals[-1]), xytext=(8, 0), textcoords="offset points",
                 va="center", fontsize=9, color=color, fontweight="bold")
-style(ax, "Las tarjetas caen mientras lo digital se acelera",
-      "Número de operaciones por instrumento, en millones")
+style(ax, "Cards fall while digital transfers accelerate",
+      "Number of transactions by instrument, millions")
 ax.yaxis.set_major_formatter(FuncFormatter(millions))
 ax.set_xticks(years)
 ax.set_xlim(2021.85, 2025.9)
 ax.margins(y=0.14)
-save(fig, "02-operaciones-por-instrumento.svg", source_y=-0.14)
+save(fig, "02-transactions-by-instrument.svg", source_y=-0.14)
 
 
 # --- 3. Wallet vs cards, indexed 2022 = 100 ----------------------------------
@@ -135,40 +135,40 @@ ax.plot(years, w_idx, color=ACCENT, linewidth=2.4, marker="o", markersize=4.5,
 ax.plot(years, c_idx, color=FADE, linewidth=2.4, marker="o", markersize=4.5,
         markerfacecolor="white", markeredgewidth=1.8, zorder=3)
 ax.axhline(100, color=GRID, linewidth=1, zorder=1)
-ax.annotate(f"Billetera móvil  ×{w_idx[-1]/100:.1f}", (years[-1], w_idx[-1]),
+ax.annotate(f"Mobile wallet  ×{w_idx[-1]/100:.1f}", (years[-1], w_idx[-1]),
             xytext=(8, 0), textcoords="offset points", va="center",
             fontsize=9.5, color=ACCENT, fontweight="bold")
-ax.annotate("Tarjetas  sin crecer", (years[-1], c_idx[-1]), xytext=(8, 0),
+ax.annotate("Cards  no growth", (years[-1], c_idx[-1]), xytext=(8, 0),
             textcoords="offset points", va="center", fontsize=9.5, color=MUTED,
             fontweight="bold")
-style(ax, "Misma base, trayectorias opuestas",
-      "Operaciones indexadas, 2022 = 100")
+style(ax, "Same starting point, opposite paths",
+      "Transactions indexed, 2022 = 100")
 ax.set_xticks(years)
 ax.set_xlim(2021.85, 2026.0)
 ax.margins(y=0.12)
-save(fig, "03-indexado-billetera-vs-tarjetas.svg", source_y=-0.14)
+save(fig, "03-wallet-vs-cards-indexed.svg", source_y=-0.14)
 
 
 # --- 4. Wallet share of retail payments, H1 2025 vs H1 2026 ------------------
 
 fig, ax = plt.subplots(figsize=(7.2, 3.4))
 rows4 = [
-    ("Participación en el número de operaciones", 37.0, 41.8),
-    ("Participación en el valor", 4.2, 7.7),
+    ("Share of number of transactions", 37.0, 41.8),
+    ("Share of value", 4.2, 7.7),
 ]
 for i, (label, a, b) in enumerate(rows4):
     ax.plot([a, b], [i, i], color=GRID, linewidth=3, solid_capstyle="round", zorder=1)
     ax.scatter([a], [i], s=70, color=FADE, zorder=3)
     ax.scatter([b], [i], s=70, color=ACCENT, zorder=3)
-    ax.annotate(f"{a:.1f}%".replace(".", ","), (a, i), xytext=(0, 11),
+    ax.annotate(f"{a:.1f}%", (a, i), xytext=(0, 11),
                 textcoords="offset points", ha="center", fontsize=9, color=MUTED)
-    ax.annotate(f"{b:.1f}%".replace(".", ","), (b, i), xytext=(0, 11),
+    ax.annotate(f"{b:.1f}%", (b, i), xytext=(0, 11),
                 textcoords="offset points", ha="center", fontsize=9.5,
                 color=ACCENT, fontweight="bold")
     ax.text(-1.5, i, label, ha="right", va="center", fontsize=10, color=INK)
 
-style(ax, "La billetera móvil gana terreno rápido",
-      "Participación en los pagos minoristas: 1er semestre 2025 (gris) frente a 1er semestre 2026 (naranja)")
+style(ax, "Mobile wallets are gaining share fast",
+      "Share of retail payments: H1 2025 (gray) vs. H1 2026 (orange)")
 ax.set_ylim(-0.7, 1.7)
 ax.set_yticks([])
 ax.set_xlim(0, 46)
@@ -178,7 +178,7 @@ ax.grid(axis="x", color=GRID, linewidth=0.8)
 ax.grid(axis="y", visible=False)
 for side in ("left",):
     ax.spines[side].set_visible(False)
-save(fig, "04-participacion-pagos-minoristas.svg", source_y=-0.30)
+save(fig, "04-retail-payment-share.svg", source_y=-0.30)
 
 
 print("\nDone. 4 charts in", OUT)

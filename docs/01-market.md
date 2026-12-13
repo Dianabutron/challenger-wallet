@@ -22,7 +22,7 @@ All figures below come from the Banco Central de Bolivia (BCB). Figures marked *
 - Wallets issued reached **6.7 million in 2025**, up from 4.4 million in 2024 and **+319% over five years**.
 - The trend held into 2026: transaction value reached **BOB 58,181 million by June 2026, +110%** year on year.
 
-![Mobile wallet transaction value, 2022–2025](../charts/01-valor-billetera-movil.svg)
+![Mobile wallet transaction value, 2022–2025](../charts/01-wallet-value.svg)
 
 ## 2. Cards are losing ground while digital transfers accelerate
 
@@ -36,7 +36,7 @@ All figures below come from the Banco Central de Bolivia (BCB). Figures marked *
 - QR instant payments processed **892 million transactions in 2025 (+131%)** — about 28 per second — and now make up **86% of all electronic transfers**.
 - QR is interoperable by regulation, so a new wallet does not need to build its own merchant acceptance network to be useful on day one.
 
-![Transactions by instrument, 2022–2025](../charts/02-operaciones-por-instrumento.svg)
+![Transactions by instrument, 2022–2025](../charts/02-transactions-by-instrument.svg)
 
 ## 3. The gap: wallets won the count, not the value
 
@@ -49,19 +49,16 @@ Wallets handle **42% of retail transactions but under 8% of their value**. The a
 
 My reading: people use wallets for small, frequent payments — the QR at the corner store, splitting a bill — and keep larger, less frequent money movements on bank channels. That is a hypothesis, not a finding: the BCB data shows the gap, not its cause. Discovery (see `02-users.md`) is where it gets tested.
 
-![Mobile wallet share of retail payments](../charts/04-participacion-pagos-minoristas.svg)
+![Mobile wallet share of retail payments](../charts/04-retail-payment-share.svg)
 
 ## 4. A concentrated field of issuers
 
 Only **five entities** are authorized to issue mobile wallets:
 
-| Issuer | Type |
-|---|---|
-| Tigo Money (E-FECTIVO ESPM S.A.) | Mobile payment service company (ESPM) |
-| Banco Nacional de Bolivia | Bank |
-| Yape (Banco de Crédito de Bolivia) | Bank |
-| Banco Ganadero | Bank |
-| Yasta (Banco Unión) | Bank — joined July 2024 |
+| Issuer type | Number | Note |
+|---|---|---|
+| Bank | 4 | One joined in July 2024 |
+| Mobile payment service company (ESPM) | 1 | The only non-bank issuer |
 
 Four of five are banks. Their wallets extend an existing bank account; the product is built around the account, not around the user's daily life outside banking.
 

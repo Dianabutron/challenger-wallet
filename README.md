@@ -10,7 +10,7 @@ Mobile wallets in Bolivia already carry **42% of retail transactions but under 8
 
 **Design question:** how might a new mobile wallet become the place people keep and move larger amounts, without losing the speed that won the small payments?
 
-![Mobile wallet transaction value, 2022–2025](charts/01-valor-billetera-movil.svg)
+![Mobile wallet transaction value, 2022–2025](charts/01-wallet-value.svg)
 
 ## Approach
 
