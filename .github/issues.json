@@ -1,0 +1,142 @@
+[
+ {
+  "id": "US-01",
+  "title": "US-01 · Sign up with ID and selfie",
+  "body": "**As** a new user, **I want** to open an account with my national ID and a selfie, **so that** I can start using the wallet without going to a branch.\n\n### Acceptance criteria\nSee [`features/01-account-and-access.feature`](https://github.com/Dianabutron/challenger-wallet/blob/main/features/01-account-and-access.feature) — the scenario marked `# US-01`.\n\n### Traceability\n| | |\n|---|---|\n| Requirements | FR-01, FR-02 |\n| Non-functional | NFR-01 |\n| Operation | OP01 |\n| RICE rank | 19 of 34 |\n| Segment | A+B |\n\nPart of the MVP defined in [`docs/05-mvp-scope.md`](https://github.com/Dianabutron/challenger-wallet/blob/main/docs/05-mvp-scope.md).",
+  "labels": [
+   "epic: account",
+   "mvp",
+   "segment: A",
+   "segment: B"
+  ]
+ },
+ {
+  "id": "US-02",
+  "title": "US-02 · Authorize payments with a device-bound second factor",
+  "body": "**As** a user, **I want** to authorize payments with my fingerprint instead of typing a code, **so that** paying stays fast while meeting the two-factor rule.\n\n### Acceptance criteria\nSee [`features/01-account-and-access.feature`](https://github.com/Dianabutron/challenger-wallet/blob/main/features/01-account-and-access.feature) — the scenario marked `# US-02`.\n\n### Traceability\n| | |\n|---|---|\n| Requirements | FR-04 |\n| Non-functional | NFR-09 |\n| Operation | OP03 |\n| RICE rank | 10 of 34 |\n| Segment | A+B |\n\nPart of the MVP defined in [`docs/05-mvp-scope.md`](https://github.com/Dianabutron/challenger-wallet/blob/main/docs/05-mvp-scope.md).",
+  "labels": [
+   "epic: account",
+   "mvp",
+   "segment: A",
+   "segment: B"
+  ]
+ },
+ {
+  "id": "US-03",
+  "title": "US-03 · Top up the wallet from a bank transfer",
+  "body": "**As** a user, **I want** to add money from my bank and see it arrive at once, **so that** I never wonder whether my money arrived.\n\n### Acceptance criteria\nSee [`features/02-money-in.feature`](https://github.com/Dianabutron/challenger-wallet/blob/main/features/02-money-in.feature) — the scenario marked `# US-03`.\n\n### Traceability\n| | |\n|---|---|\n| Requirements | FR-05, FR-18 |\n| Non-functional | NFR-13 |\n| Operation | OP06 |\n| RICE rank | 5 of 34 |\n| Segment | A+B |\n\nPart of the MVP defined in [`docs/05-mvp-scope.md`](https://github.com/Dianabutron/challenger-wallet/blob/main/docs/05-mvp-scope.md).",
+  "labels": [
+   "epic: money-in",
+   "mvp",
+   "segment: A",
+   "segment: B"
+  ]
+ },
+ {
+  "id": "US-04",
+  "title": "US-04 · Receive a QR payment from any wallet",
+  "body": "**As** a user, **I want** to receive payments by QR from any wallet or bank, **so that** anyone can pay me, whatever app they use.\n\n### Acceptance criteria\nSee [`features/02-money-in.feature`](https://github.com/Dianabutron/challenger-wallet/blob/main/features/02-money-in.feature) — the scenario marked `# US-04`.\n\n### Traceability\n| | |\n|---|---|\n| Requirements | FR-06 |\n| Non-functional | — |\n| Operation | OP07 |\n| RICE rank | 11 of 34 |\n| Segment | A+B |\n\nPart of the MVP defined in [`docs/05-mvp-scope.md`](https://github.com/Dianabutron/challenger-wallet/blob/main/docs/05-mvp-scope.md).",
+  "labels": [
+   "epic: money-in",
+   "mvp",
+   "segment: A",
+   "segment: B"
+  ]
+ },
+ {
+  "id": "US-05",
+  "title": "US-05 · Pay at a store by QR",
+  "body": "**As** a user, **I want** to pay by scanning a store's QR code, **so that** I can pay anywhere QR is accepted.\n\n### Acceptance criteria\nSee [`features/03-paying-and-sending.feature`](https://github.com/Dianabutron/challenger-wallet/blob/main/features/03-paying-and-sending.feature) — the scenario marked `# US-05`.\n\n### Traceability\n| | |\n|---|---|\n| Requirements | FR-08, FR-04 |\n| Non-functional | NFR-09 |\n| Operation | OP11 |\n| RICE rank | 13 of 34 |\n| Segment | A+B |\n\nPart of the MVP defined in [`docs/05-mvp-scope.md`](https://github.com/Dianabutron/challenger-wallet/blob/main/docs/05-mvp-scope.md).",
+  "labels": [
+   "epic: paying",
+   "mvp",
+   "segment: A",
+   "segment: B"
+  ]
+ },
+ {
+  "id": "US-06",
+  "title": "US-06 · Top up a phone line (BOB 20 exemption)",
+  "body": "**As** a household bill manager, **I want** to top up phone lines in a few taps, **so that** the most frequent payment is also the fastest.\n\n### Acceptance criteria\nSee [`features/03-paying-and-sending.feature`](https://github.com/Dianabutron/challenger-wallet/blob/main/features/03-paying-and-sending.feature) — the scenario marked `# US-06`.\n\n### Traceability\n| | |\n|---|---|\n| Requirements | FR-11 |\n| Non-functional | NFR-10 |\n| Operation | OP15 |\n| RICE rank | 14 of 34 |\n| Segment | B |\n\nPart of the MVP defined in [`docs/05-mvp-scope.md`](https://github.com/Dianabutron/challenger-wallet/blob/main/docs/05-mvp-scope.md).",
+  "labels": [
+   "epic: paying",
+   "mvp",
+   "segment: B"
+  ]
+ },
+ {
+  "id": "US-07",
+  "title": "US-07 · Send money to a new bank account",
+  "body": "**As** a user, **I want** to send a larger amount to a bank account I have not used before, **so that** I can move money out of the wallet safely.\n\n### Acceptance criteria\nSee [`features/03-paying-and-sending.feature`](https://github.com/Dianabutron/challenger-wallet/blob/main/features/03-paying-and-sending.feature) — the scenario marked `# US-07`.\n\n### Traceability\n| | |\n|---|---|\n| Requirements | FR-10 |\n| Non-functional | NFR-09 |\n| Operation | OP13 |\n| RICE rank | 7 of 34 |\n| Segment | A+B |\n\nPart of the MVP defined in [`docs/05-mvp-scope.md`](https://github.com/Dianabutron/challenger-wallet/blob/main/docs/05-mvp-scope.md).",
+  "labels": [
+   "epic: paying",
+   "mvp",
+   "segment: A",
+   "segment: B"
+  ]
+ },
+ {
+  "id": "US-08",
+  "title": "US-08 · Move money into a savings pocket",
+  "body": "**As** an everyday QR user, **I want** to keep money apart from my spending balance, **so that** the wallet holds money I am keeping, not only money I spend.\n\n### Acceptance criteria\nSee [`features/04-keeping-and-managing.feature`](https://github.com/Dianabutron/challenger-wallet/blob/main/features/04-keeping-and-managing.feature) — the scenario marked `# US-08`.\n\n### Traceability\n| | |\n|---|---|\n| Requirements | FR-12 |\n| Non-functional | — |\n| Operation | OP25 |\n| RICE rank | 9 of 34 |\n| Segment | A |\n\nPart of the MVP defined in [`docs/05-mvp-scope.md`](https://github.com/Dianabutron/challenger-wallet/blob/main/docs/05-mvp-scope.md).",
+  "labels": [
+   "epic: managing",
+   "mvp",
+   "segment: A"
+  ]
+ },
+ {
+  "id": "US-09",
+  "title": "US-09 · Get reminded before a bill is due",
+  "body": "**As** a household bill manager, **I want** to be reminded before each bill is due, **so that** nothing gets missed.\n\n### Acceptance criteria\nSee [`features/04-keeping-and-managing.feature`](https://github.com/Dianabutron/challenger-wallet/blob/main/features/04-keeping-and-managing.feature) — the scenario marked `# US-09`.\n\n### Traceability\n| | |\n|---|---|\n| Requirements | FR-13, FR-14 |\n| Non-functional | — |\n| Operation | OP22 |\n| RICE rank | 15 of 34 |\n| Segment | B |\n\nPart of the MVP defined in [`docs/05-mvp-scope.md`](https://github.com/Dianabutron/challenger-wallet/blob/main/docs/05-mvp-scope.md).",
+  "labels": [
+   "epic: managing",
+   "mvp",
+   "segment: B"
+  ]
+ },
+ {
+  "id": "US-10",
+  "title": "US-10 · See how much I can still move today",
+  "body": "**As** a user, **I want** to see my remaining limits at any time, **so that** I never find out about a limit by having a payment rejected.\n\n### Acceptance criteria\nSee [`features/05-trust.feature`](https://github.com/Dianabutron/challenger-wallet/blob/main/features/05-trust.feature) — the scenario marked `# US-10`.\n\n### Traceability\n| | |\n|---|---|\n| Requirements | FR-16, FR-02 |\n| Non-functional | — |\n| Operation | OP29 |\n| RICE rank | 1 of 34 |\n| Segment | A+B |\n\nPart of the MVP defined in [`docs/05-mvp-scope.md`](https://github.com/Dianabutron/challenger-wallet/blob/main/docs/05-mvp-scope.md).",
+  "labels": [
+   "epic: trust",
+   "mvp",
+   "segment: A",
+   "segment: B"
+  ]
+ },
+ {
+  "id": "US-11",
+  "title": "US-11 · Report a transfer sent to the wrong person",
+  "body": "**As** a user, **I want** to report a mistaken transfer from the transaction itself, **so that** I know a mistake can be fixed and can follow it to the end.\n\n### Acceptance criteria\nSee [`features/05-trust.feature`](https://github.com/Dianabutron/challenger-wallet/blob/main/features/05-trust.feature) — the scenario marked `# US-11`.\n\n### Traceability\n| | |\n|---|---|\n| Requirements | FR-20 |\n| Non-functional | — |\n| Operation | OP31 |\n| RICE rank | 18 of 34 |\n| Segment | A+B |\n\nPart of the MVP defined in [`docs/05-mvp-scope.md`](https://github.com/Dianabutron/challenger-wallet/blob/main/docs/05-mvp-scope.md).",
+  "labels": [
+   "epic: trust",
+   "mvp",
+   "segment: A",
+   "segment: B"
+  ]
+ },
+ {
+  "id": "US-12",
+  "title": "US-12 · Freeze the wallet after losing the phone",
+  "body": "**As** a user, **I want** to freeze my wallet at once if I lose my phone, **so that** nobody can spend my money.\n\n### Acceptance criteria\nSee [`features/05-trust.feature`](https://github.com/Dianabutron/challenger-wallet/blob/main/features/05-trust.feature) — the scenario marked `# US-12`.\n\n### Traceability\n| | |\n|---|---|\n| Requirements | FR-19 |\n| Non-functional | — |\n| Operation | OP32 |\n| RICE rank | 6 of 34 |\n| Segment | A+B |\n\nPart of the MVP defined in [`docs/05-mvp-scope.md`](https://github.com/Dianabutron/challenger-wallet/blob/main/docs/05-mvp-scope.md).",
+  "labels": [
+   "epic: trust",
+   "mvp",
+   "segment: A",
+   "segment: B"
+  ]
+ },
+ {
+  "id": "US-13",
+  "title": "US-13 · Keep reading after a session times out",
+  "body": "**As** a user, **I want** the screen I was reading to stay visible when my session ends, **so that** the 60-second timeout does not make me start over.\n\n### Acceptance criteria\nSee [`features/05-trust.feature`](https://github.com/Dianabutron/challenger-wallet/blob/main/features/05-trust.feature) — the scenario marked `# US-13`.\n\n### Traceability\n| | |\n|---|---|\n| Requirements | — |\n| Non-functional | NFR-11 |\n| Operation | — |\n| RICE rank | n/a (non-functional) of 34 |\n| Segment | A+B |\n\nPart of the MVP defined in [`docs/05-mvp-scope.md`](https://github.com/Dianabutron/challenger-wallet/blob/main/docs/05-mvp-scope.md).",
+  "labels": [
+   "epic: trust",
+   "mvp",
+   "segment: A",
+   "segment: B"
+  ]
+ }
+]
